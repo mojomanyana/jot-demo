@@ -1,0 +1,11 @@
+{
+  "name": "jot",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "jot": "./bin/jot.js"
+  },
+  "scripts": {
+    "test": "node --test test/**/*.test.js"
+  }
+}
