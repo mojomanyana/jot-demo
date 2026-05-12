@@ -4,7 +4,7 @@ import os from 'node:os';
 import type { Note } from './types.js';
 
 function defaultPath(): string {
-  return path.join(os.homedir(), '.jot.json');
+  return process.env['JOT_FILE'] ?? path.join(os.homedir(), '.jot.json');
 }
 
 export function loadNotes(filePath?: string): Note[] {
